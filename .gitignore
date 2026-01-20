@@ -1,0 +1,16 @@
+# CMake Build Artifacts
+build/
+out/
+CMakeSettings.json
+
+# Visual Studio
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.user
+
+# System
+Thumbs.db
+Desktop.ini
